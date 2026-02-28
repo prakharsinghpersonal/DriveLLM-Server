@@ -1,3 +1,4 @@
 - Commit 2 (PagedAttention Configuration): Implement the vLLM engine initialization, explicitly tuning PagedAttention parameters (block size, GPU memory utilization) for extreme token generation.
 - Commit 3 (Horizontal Scaling): Containerize the server and write configurations (e.g., Kubernetes or Docker Swarm) to deploy multiple instances behind a load balancer.
 - Commit 4 (Grafana Telemetry): Integrate Prometheus metrics endpoints into the server. Create a Grafana dashboard JSON export to visualize GPU utilization and token generation rates.
+- Commit 5 (Deployment & Polish): Write documentation on how to scale the servers horizontally and import the Grafana dashboard.
