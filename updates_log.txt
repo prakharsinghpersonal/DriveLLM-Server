@@ -1,0 +1,1 @@
+- Upgrade DriveLLM-Server by integrating advanced system-level metric gathering. Expose Linux kernel networking metrics (such as TCP socket states and memory page faults) directly into the existing Prometheus endpoints, and visualize them on the Grafana dashboard to proactively detect HPC network bottlenecks.
